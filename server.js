@@ -14,10 +14,12 @@ const server = http.createServer(app);
 // ----------------------------------------------------
 // ✅ ALLOWED ORIGINS (Frontend URLs)
 // ----------------------------------------------------
-const ALLOWED_ORIGINS = [      // alt domain (optional)
+const ALLOWED_ORIGINS = [
+  "https://rehab-website-rho.vercel.app",   // your deployed frontend
+  "https://rehab-website.vercel.app",       // alt domain (optional)
   "http://localhost:5173",                  // Vite local dev
   "http://localhost:3000",
-  "https://eliterehab.vercel.app/"                  // fallback local
+  "https://eliterehab.vercel.app"                  // fallback local
 ];
 
 // ----------------------------------------------------
